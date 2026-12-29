@@ -12,7 +12,7 @@ The analysis combines **Python, SQL, and Tableau** to transform raw trip-level d
 
 The project follows an end-to-end analytics workflow:
 
-**Raw Data → Data Quality → Cleaning → Feature Engineering → EDA → SQL Analytics → Tableau → Business Recommendations**
+**Raw Data → Data Quality → Cleaning → Feature Engineering → EDA → SQL Analytics → Business Recommendations**
 
 ---
 

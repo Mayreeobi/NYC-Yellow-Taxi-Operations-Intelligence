@@ -8,11 +8,11 @@ Exploratory Data Analysis of Urban Mobility - May 2026
 
 This project analyzes NYC Yellow Taxi trip data for **May 2026** to understand urban mobility patterns, revenue performance, passenger behavior, geographic demand, and operational efficiency.
 
-The analysis combines **Python, SQL, and Tableau** to transform raw trip-level data into actionable business insights.
+The analysis combines **Python, and SQL** to transform raw trip-level data into actionable business insights.
 
 The project follows an end-to-end analytics workflow:
 
-**Raw Data → Data Quality → Cleaning → Feature Engineering → EDA → SQL Analytics → Business Recommendations**
+**Raw Data → Data Quality → Cleaning → Feature Engineering → EDA → SQL → Business Recommendations**
 
 ---
 

@@ -284,21 +284,6 @@ The SQL analysis is organized into ten analytical areas.
 
 ---
 
-# Tableau Dashboard
-
-The final Tableau dashboard provides an executive view of:
-
-* Executive Summary : High-level KPIs, total revenue trend, fare/tip distributions.
-
-* Demand: Hourly demand, Day-of-week demand, Rush-hour demand
-
-* Revenue: Revenue by hour, borough, revenue per mile, payment performance
-
-* Geography: Pickup zones, drop-off zones, borough performance, route performance
-
-* Operations: Trip duration, average speed, airport trips, trip categories
-
----
 
 # Tools & Technologies
 
@@ -310,8 +295,6 @@ The final Tableau dashboard provides an executive view of:
 | Matplotlib | Visualization                              |
 | Seaborn    | Statistical visualization                  |
 | SQL        | Business analytics and aggregation         |
-| Tableau    | Executive dashboard                        |
-| Git/GitHub | Version control and portfolio presentation |
 
 ---
 
@@ -331,9 +314,6 @@ NYC-Yellow-Taxi-Operations-Intelligence/
 │
 ├── sql/
 │   └── operational_queries.sql                  # Analytics & KPI SQL
-│
-├── dashboards/
-│   └── NYC_Taxi_Operations_Intelligence.twbx    # Tableau Dashboard Workbook
 │
 └── README.md
 ```
@@ -377,9 +357,9 @@ Therefore, observed relationships should be interpreted as associations rather t
 
 **Chinyere Obi**
 
-Data Analyst | Product Analytics | Business Intelligence
+Data Analyst | Business Intelligence | Tableau Developer
 
 Skills demonstrated:
 
-**Python • SQL • Tableau • Data Quality • EDA • Feature Engineering • Business Analytics • Data Storytelling**
+**Python • SQL • Data Quality • EDA • Feature Engineering • Business Analytics • Data Storytelling**
 
